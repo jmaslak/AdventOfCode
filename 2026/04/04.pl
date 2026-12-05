@@ -10,8 +10,6 @@ use lib '.';
 use JTM::Boilerplate 'script';
 use Table;
 
-my (@colors) = ('r', 'o', 'y', 'g', 'b', 'v');
-
 MAIN: {
     my $t = Table->new();
     my $part1 = 0;
